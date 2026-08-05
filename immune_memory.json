@@ -1,15 +1,9 @@
 {
   "failure_count": 0,
   "last_failure_sha": "64f765dc47b20ae8d34ed377689b03d6087af182",
-  "last_healed_sha": "4772375ec0506e51ca2e47772393cb15bd1eee6c",
-  "last_healed_at": "2026-07-10T08:32:02.775165+00:00",
+  "last_healed_sha": "3adbc77b08b503ea1d47462a9de55125733e0a60",
+  "last_healed_at": "2026-08-05T10:03:21.523032+00:00",
   "history": [
-    {
-      "sha": "ff9198942025d3bdae6d08e403a5501c0263ba92",
-      "action": "PATCH",
-      "healed": true,
-      "timestamp": "2026-07-08T10:49:30.692089+00:00"
-    },
     {
       "sha": "aac97a6feedf83f960347aedce3f43261454b6b9",
       "action": "PATCH",
@@ -123,6 +117,12 @@
       "action": "PATCH",
       "healed": true,
       "timestamp": "2026-07-10T08:32:02.775182+00:00"
+    },
+    {
+      "sha": "3adbc77b08b503ea1d47462a9de55125733e0a60",
+      "action": "PATCH",
+      "healed": true,
+      "timestamp": "2026-08-05T10:03:21.523048+00:00"
     }
   ]
 }
